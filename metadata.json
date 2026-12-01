@@ -1,0 +1,6 @@
+{
+  "name": "Agentic AI Disaster Assessment & Response System",
+  "description": "Aerial UAV and satellite disaster image analysis, GNSS camera georeferencing, interactive Leaflet hazard mapping, and multi-agent rescue response planning powered by Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
